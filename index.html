@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Transcript Bot — Discord Transcripts & Community Tools</title>
+    <meta
+      name="description"
+      content="Transcript Bot: nette ticket-transcripts, moderatie, welkom en giveaways. Nodig de bot uit op jouw Discord-server."
+    />
+    <link rel="icon" href="assets/logo.png" type="image/png" />
+    <link rel="apple-touch-icon" href="assets/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="brand-lockup" href="#top">
+        <img src="assets/logo.png" alt="" width="36" height="36" />
+        <span>Transcript Bot</span>
+      </a>
+      <nav class="nav">
+        <a href="#features">Features</a>
+        <a href="#transcripts">Transcripts</a>
+        <a href="#invite" class="nav-pill" id="nav-invite">Uitnodigen</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-bg" aria-hidden="true">
+          <img
+            src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2400&q=80"
+            alt=""
+          />
+          <div class="hero-shade"></div>
+          <div class="hero-orb"></div>
+        </div>
+
+        <div class="hero-inner">
+          <div class="hero-brand reveal">
+            <img class="hero-logo" src="assets/logo.png" alt="Transcript Bot logo" />
+            <p class="hero-name">Transcript Bot</p>
+          </div>
+          <h1 class="reveal d1">Elke ticket. Netjes bewaard.</h1>
+          <p class="hero-lede reveal d2">
+            Custom Discord-bot met transcripts, tickets, moderatie en community
+            tools — uitnodigen in één klik.
+          </p>
+          <div class="hero-actions reveal d3">
+            <a class="btn btn-main" id="invite-btn" href="#invite">Bot uitnodigen</a>
+            <a class="btn btn-line" href="#features">Bekijk features</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="features" id="features">
+        <header class="block-head">
+          <h2>Gebouwd voor servers die serieus zijn</h2>
+          <p>Van support tot community — één bot, schone flow.</p>
+        </header>
+
+        <div class="feature-rail">
+          <article>
+            <span>01</span>
+            <h3>Ticket transcripts</h3>
+            <p>Sluit een ticket en bewaar het gesprek als nette transcript.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Ticketsysteem</h3>
+            <p>Panels, categorieën en staff-controle zonder chaos.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Moderatie</h3>
+            <p>Ban, unban en overzicht houden over je community.</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>Welkom & autorole</h3>
+            <p>Nieuwe leden landen meteen goed in je server.</p>
+          </article>
+          <article>
+            <span>05</span>
+            <h3>Giveaways</h3>
+            <p>Start, eindig en reroll — klaar voor events.</p>
+          </article>
+          <article>
+            <span>06</span>
+            <h3>Announces</h3>
+            <p>Officiële embeds met jouw merk en logo.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="transcripts" id="transcripts">
+        <div class="transcript-panel">
+          <div class="transcript-copy">
+            <p class="eyebrow">Core feature</p>
+            <h2>Transcripts die er professioneel uitzien</h2>
+            <p>
+              Geen kwijtgeraakte ticketgeschiedenis meer. Transcript Bot bewaart
+              gesprekken overzichtelijk — ideaal voor staff, appeals en audit.
+            </p>
+          </div>
+          <div class="transcript-preview" aria-hidden="true">
+            <div class="preview-bar">
+              <img src="assets/logo.png" alt="" width="22" height="22" />
+              <span>ticket-4821-transcript.txt</span>
+            </div>
+            <pre>
+[14:02] Alex — Hallo, ik heb hulp nodig
+[14:03] Staff Maya — Hey! Wat is er aan de hand?
+[14:04] Alex — Mijn rol werkt niet meer
+[14:05] Staff Maya — Fix is live, check even
+[14:06] Alex — Top, werkt weer. Thanks!
+            </pre>
+          </div>
+        </div>
+      </section>
+
+      <section class="invite" id="invite">
+        <div class="invite-box">
+          <img src="assets/logo.png" alt="" class="invite-logo" />
+          <h2>Nodig Transcript Bot uit</h2>
+          <p>Kies je server, bevestig de rechten — klaar.</p>
+          <div class="invite-actions">
+            <a class="btn btn-main" id="invite-btn-2" href="#">Bot uitnodigen</a>
+            <a class="btn btn-line" id="support-btn" href="#" target="_blank" rel="noopener"
+              >Support Discord</a
+            >
+          </div>
+          <ol class="invite-steps">
+            <li>Klik op uitnodigen</li>
+            <li>Selecteer je Discord-server</li>
+            <li>Autoriseer — bot is live</li>
+          </ol>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-brand">
+        <img src="assets/logo.png" alt="" width="28" height="28" />
+        <span>Transcript Bot</span>
+      </div>
+      <p>Custom Discord bot · transcripts & community tools</p>
+    </footer>
+
+    <script src="site-config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
